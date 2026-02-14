@@ -1,0 +1,12 @@
+streamlit
+openai-whisper
+torch
+requests
+python-dotenv
+pandas
+plotly
+setuptools
+numpy<2.0.0
+textblob
+soundfile
+scipy
